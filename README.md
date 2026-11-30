@@ -2,7 +2,7 @@
 
 I work across backend, frontend and infrastructure, with a strong Java/Spring Boot background and 9+ years in software engineering.
 
-I'm also co-building **[DoubleL](https://official.doppiaelletech.workers.dev/)** with [@sabal-devops](https://github.com/sabal-devops).
+I'm also co-building **[DoubleL](https://github.com/doppiaelle)** with [@sabal-devops](https://github.com/sabal-devops).
 
 ### 🚀 Live products
 
@@ -28,4 +28,4 @@ I'm also co-building **[DoubleL](https://official.doppiaelletech.workers.dev/)**
 - **2018–2021 · Full-Stack Developer** — Java/Spring, Angular, React, CI/CD and migration automation.
 - **2017–2018 · Junior Java Developer** — Backend services, REST APIs and enterprise application maintenance.
 
-[**DoubleL ↗**](https://official.doppiaelletech.workers.dev/) · [**GitHub organization ↗**](https://github.com/doppiaelle) · [**LinkedIn ↗**](https://www.linkedin.com/in/lorenzo-carovillano/)
+[**LinkedIn ↗**](https://www.linkedin.com/in/lorenzo-carovillano/)
