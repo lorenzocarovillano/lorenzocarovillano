@@ -2,18 +2,11 @@
 
 I work across backend, frontend and infrastructure, with a strong Java/Spring Boot background and 9+ years in software engineering.
 
-I'm also co-building **[DoubleL](https://github.com/doppiaelle)** with [@sabal-devops](https://github.com/sabal-devops).
+I'm also co-building **[🐸DoubleL](https://github.com/doppiaelle)** with [@sabal-devops](https://github.com/sabal-devops).
 
-### 🚀 Live products
+### 🚀 DoubleL live projects
 
 - **[Brief2Done](https://brief2done.doppiaelletech.workers.dev/)** — A workspace for finding projects, agreeing on terms and managing delivery. [Product page ↗](https://doppiaelle.github.io/marketing-advertising/brief2done/)
-- **[feeddy](https://feeddy-dev.duckdns.org/)** — Content planning, social media workflows and AI-assisted tools. [Product page ↗](https://doppiaelle.github.io/marketing-advertising/feeddy/)
-- **[GitGram](https://gitgram.doppiaelletech.workers.dev/)** — GitHub-connected collaboration, real-time chat and project activity.
-
-### 🛠️ In development
-
-- **[LL Platform](https://doppiaelle.github.io/marketing-advertising/ll-platform/)** — Multi-tenant infrastructure orchestration built around Kubernetes, AWX and Ansible.
-- **[SecuRA](https://doppiaelle.github.io/marketing-advertising/secura/)** — Self-hosted vulnerability management and remediation tracking.
 - **[Kritoma](https://doppiaelle.github.io/marketing-advertising/kritoma/)** — An independent trading card game (TCG), with digital card design tools and an online play system in development.
 
 ### ⚙️ Tech
