@@ -6,8 +6,8 @@ I'm also co-building **[🐸DoubleL](https://github.com/doppiaelle)** with [@sab
 
 ### 🚀 DoubleL live projects
 
-- **[Brief2Done](https://brief2done.doppiaelletech.workers.dev/)** — A workspace for finding projects, agreeing on terms and managing delivery. [Product page ↗](https://doppiaelle.github.io/marketing-advertising/brief2done/)
-- **[Kritoma](https://doppiaelle.github.io/marketing-advertising/kritoma/)** — An independent trading card game (TCG), with digital card design tools and an online play system in development.
+- **[Brief2Done](https://www.brief2done.workers.dev)** — A workspace for finding projects, agreeing on terms and managing delivery.
+- **[Kritoma](https://kritoma.tcg-lab.workers.dev)** — An independent trading card game (TCG), with digital card design tools and an online play system.
 
 ### ⚙️ Tech
 
